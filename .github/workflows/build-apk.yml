@@ -290,7 +290,7 @@ jobs:
 
       - name: Pack the app, fonts and icon
         run: |
-          cp index.html app/src/main/assets/index.html
+          cp -r index.html style.css app.js images sfx app/src/main/assets/
           npm install --no-save --prefix /tmp/f @fontsource/space-mono @fontsource/bungee @fontsource/permanent-marker @fontsource/rubik
           for f in space-mono bungee permanent-marker rubik; do cp -r /tmp/f/node_modules/@fontsource/$f app/src/main/assets/fonts/$f; done
           cat > app/src/main/assets/fonts/fonts.css <<'EOF'
