@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/animated-banner.svg" width="100%" alt="Ghetto-Fied Phil. Roll fast. Grab faster." />
+<img src="assets/phil.gif" width="100%" alt="Ghetto-Fied Phil. Roll fast. Grab faster."/>
 
 <br />
 
