@@ -9,7 +9,7 @@
 ![Virtual cash only](https://img.shields.io/badge/CASH-VIRTUAL_ONLY-24c98d?style=for-the-badge)
 ![Game](https://img.shields.io/badge/GAME-STREET_DICE-ffb545?style=for-the-badge)
 ![Status](https://img.shields.io/badge/BUILD-V7_IN_PROGRESS-a78bfa?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-WEBSIM_%2B_DISCORD_PLANNED-5865F2?style=for-the-badge)
+
 
 ### 🎲 STREET DICE · BIG MOUTH · FAST HANDS 💰
 
@@ -22,7 +22,7 @@
 </div>
 
 > [!IMPORTANT]
-> **This is a virtual-cash game. No real-money wagers, payouts, or cash prizes.** The Websim link is the original project link supplied by the creator. Availability, sharing, and remix permissions depend on Websim settings.
+> **This is a virtual-cash game. No real-money wagers, payouts, or cash prizes.** 
 
 ---
 
