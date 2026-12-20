@@ -37,7 +37,7 @@ jobs:
 
       - name: Make the Android project
         run: |
-          mkdir -p app/src/main/java/com/aunt13psychot1c/chaosdiscomatrix app/src/main/assets/fonts
+          mkdir -p app/src/main/java/com/aunt13psychot1c/ghettofiedphil app/src/main/assets/fonts
 
           cat > settings.gradle.kts <<'EOF'
           pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
@@ -45,7 +45,7 @@ jobs:
               repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
               repositories { google(); mavenCentral() }
           }
-          rootProject.name = "ChaosDiscoMatrix"
+          rootProject.name = "Ghettofiedphil"
           include(":app")
           EOF
 
@@ -68,10 +68,10 @@ jobs:
               id("org.jetbrains.kotlin.android")
           }
           android {
-              namespace = "com.aunt13psychot1c.chaosdiscomatrix"
+              namespace = "com.aunt13psychot1c.ghettofiedphil"
               compileSdk = 34
               defaultConfig {
-                  applicationId = "com.aunt13psychot1c.chaosdiscomatrix"
+                  applicationId = "com.aunt13psychot1c.ghettofiedphil"
                   minSdk = 29
                   targetSdk = 34
                   versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
@@ -118,8 +118,8 @@ jobs:
           </manifest>
           EOF
 
-          cat > app/src/main/java/com/aunt13psychot1c/chaosdiscomatrix/MainActivity.kt <<'EOF'
-          package com.aunt13psychot1c.chaosdiscomatrix
+          cat > app/src/main/java/com/aunt13psychot1c/ghettofiedphil/MainActivity.kt <<'EOF'
+          package com.aunt13psychot1c.ghettofiedphil
 
           import android.annotation.SuppressLint
           import android.content.ContentValues
