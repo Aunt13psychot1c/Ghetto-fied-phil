@@ -15,7 +15,7 @@
 
 **A little luck gets you the win. Fast fingers get you paid.**
 
-[🎮 PLAY ON WEBSIM](https://websim.com/@Aunt13psychot1c/lideifotteheheghetto-fiedggh) · [📸 SEE THE SCREENS](#-pick-your-look) · [📖 LEARN THE RULES](#-how-to-play) · [🔧 BUILD STATUS](#-build-status)
+[📸 SEE THE SCREENS](#-pick-your-look) · [📖 LEARN THE RULES](#-how-to-play) · [🔧 BUILD STATUS](#-build-status)
 
 <img src="assets/flashing-marquee.svg" width="100%" alt="Roll fast, grab faster, check your pockets" />
 
